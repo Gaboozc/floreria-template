@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="10" fill="#2d4a3e"/>
+  <!-- Pétalos de flor estilizada -->
+  <ellipse cx="22" cy="13" rx="4" ry="7" fill="#f0c4c4" opacity="0.9"/>
+  <ellipse cx="31" cy="17" rx="4" ry="7" fill="#c9a96e" opacity="0.8" transform="rotate(72 31 17)"/>
+  <ellipse cx="28" cy="28" rx="4" ry="7" fill="#f0c4c4" opacity="0.8" transform="rotate(144 28 28)"/>
+  <ellipse cx="16" cy="28" rx="4" ry="7" fill="#c9a96e" opacity="0.8" transform="rotate(216 16 28)"/>
+  <ellipse cx="13" cy="17" rx="4" ry="7" fill="#f0c4c4" opacity="0.8" transform="rotate(288 13 17)"/>
+  <!-- Centro dorado -->
+  <circle cx="22" cy="22" r="5" fill="#c9a96e"/>
+  <circle cx="22" cy="22" r="3" fill="#2d4a3e" opacity="0.5"/>
+</svg>

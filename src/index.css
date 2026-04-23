@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Variables CSS — tema floristería botánica de lujo
+   ============================================================ */
+:root {
+  --color-botanical: #2d4a3e;   /* CAMBIAR: verde botánico */
+  --color-blush:     #f0c4c4;   /* CAMBIAR: rosa pálido */
+  --color-cream:     #faf6f1;   /* CAMBIAR: crema — fondo base */
+  --color-gold:      #c9a96e;   /* CAMBIAR: dorado suave */
+  --color-bark:      #6b5c4e;   /* texto secundario */
+  --color-border:    rgba(45,74,62,0.1);
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-botanical);
+  overflow-x: hidden;
+}
+
+/* Scrollbar botánica */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
+::-webkit-scrollbar-thumb { background: var(--color-botanical); border-radius: 4px; }
+::selection { background: rgba(240,196,196,0.4); color: #2d4a3e; }
+
+/* ============================================================
+   Utilidades botánicas
+   ============================================================ */
+
+/* Patrón de hoja sutil para fondos */
+.pattern-leaf {
+  background-image: radial-gradient(circle, rgba(45,74,62,0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Sección con fondo botánico oscuro */
+.section-botanical { background: #2d4a3e; color: #faf6f1; }
+
+/* Card estilo polaroid */
+.card-polaroid {
+  background: #ffffff;
+  padding: 12px 12px 40px 12px;
+  box-shadow: 0 4px 20px rgba(45,74,62,0.12), 0 1px 4px rgba(45,74,62,0.08);
+}
+
+/* Badge de ocasión */
+.occasion-badge {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: var(--color-botanical);
+}
+
+/* Gradiente de texto dorado */
+.text-gold {
+  background: linear-gradient(135deg, #c9a96e, #e8d5a3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Línea floral decorativa */
+.floral-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-gold);
+}
+.floral-divider::before,
+.floral-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold));
+}
+.floral-divider::after {
+  background: linear-gradient(90deg, var(--color-gold), transparent);
+}
+
+/* Animación de pétalos flotantes */
+@keyframes floatPetal {
+  0%   { transform: translateY(0) rotate(0deg);   opacity: 0.7; }
+  50%  { transform: translateY(-18px) rotate(10deg); opacity: 0.4; }
+  100% { transform: translateY(0) rotate(-5deg);  opacity: 0.7; }
+}
+.petal-float { animation: floatPetal 4s ease-in-out infinite; }
